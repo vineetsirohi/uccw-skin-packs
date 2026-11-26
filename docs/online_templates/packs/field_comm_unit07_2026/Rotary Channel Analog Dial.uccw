@@ -1,0 +1,201 @@
+{
+  "background": {
+    "type": "BackgroundProperties",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "alpha": 255,
+    "angle": 0,
+    "background": "assets://skin_templates/retro/Rotary Channel Analog Dial_bg.png",
+    "mode": 1,
+    "id": 0,
+    "name": "Background",
+    "image_scale_type": 2,
+    "fill_homescreen_widget": false,
+    "drawing_order": -1
+  },
+  "meta_data": {
+    "author": "UCCW Studio",
+    "height": 640,
+    "name": "Rotary Channel Analog Dial",
+    "scale": 1,
+    "width": 640,
+    "author_email": null,
+    "creation_date": 0,
+    "sdcard_root_address": null,
+    "modify_date": 0,
+    "other_data": null,
+    "screen_height": 2400,
+    "screen_width": 1080,
+    "skin_version": "version_3",
+    "min_version_code": 326,
+    "min_version_name": "2.2.26"
+  },
+  "objects": [
+    {
+      "type": "standard_analog_clock_object",
+      "id": 0,
+      "name": "Channel Hands",
+      "drawing_order": 1,
+      "position": {
+        "x": 182,
+        "y": 116
+      },
+      "alpha": 255,
+      "angle": 0,
+      "scale": 0.92,
+      "step_mode": 0,
+      "hour_mode": 0,
+      "timezone_id": "",
+      "hour_image": "assets://defaultAnalogClockHands/sport_hour.png",
+      "minute_image": "assets://defaultAnalogClockHands/sport_minute.png",
+      "hour_color": -482012,
+      "minute_color": -856604
+    },
+    {
+      "type": "rectangle",
+      "id": 0,
+      "name": "Center Cap",
+      "drawing_order": 2,
+      "position": {
+        "x": 308,
+        "y": 242
+      },
+      "alpha": 255,
+      "angle": 0,
+      "roundness": 12,
+      "width": 24,
+      "height": 24,
+      "stroke": 2,
+      "color": -2524632,
+      "is_hollow": false,
+      "shadow": {
+        "color": -7829368,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Sub Date",
+      "drawing_order": 3,
+      "position": {
+        "x": 76,
+        "y": 570
+      },
+      "size": 24,
+      "color": -14478333,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/ShareTechMono-Regular.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "{\"day_format\": 8, \"day_of_the_week_format\": 7, \"layout_format\": \"wdm\", \"month_format\": 4, \"separator\": \" \\u00b7 \", \"separator2\": \" \", \"separator3\": \" \", \"year_format\": 1}",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 2
+      },
+      "text_provider": {
+        "id": 20,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Sub Power",
+      "drawing_order": 4,
+      "position": {
+        "x": 564,
+        "y": 570
+      },
+      "size": 26,
+      "color": -14478333,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/ChakraPetch-Bold.ttf"
+      },
+      "prefix": "PWR ",
+      "suffix": "%",
+      "text": "",
+      "text_alignment": {
+        "align": 2
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 22,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Clock App",
+      "drawing_order": 15,
+      "position": {
+        "x": 96,
+        "y": 42
+      },
+      "width": 448,
+      "height": 430,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 0,
+      "app_name": "Clock App",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Battery Usage",
+      "drawing_order": 16,
+      "position": {
+        "x": 50,
+        "y": 520
+      },
+      "width": 540,
+      "height": 82,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 5,
+      "app_name": "Battery Usage",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    }
+  ]
+}

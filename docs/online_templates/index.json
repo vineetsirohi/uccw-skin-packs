@@ -2,6 +2,62 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "field_comm_unit07_2026",
+      "title": "Field Radio & Amber Comm-Link",
+      "subtitle": "Ruggedized Comm-Link Terminal, 1-12 Rotary Channel Analog Dial, Amber LCD Weather Meter & Radio Audio Deck",
+      "description": "Tactile ruggedized field transceiver widgets crafted in weathered gunmetal, stepped rust-terracotta armor plating, hex socket bolts, and glowing backlit amber LCD displays: a 4x4 Field Comm-Link Terminal with rotary knob & interactive SCAN/PTT/MODE buttons, a knurled 1-12 Rotary Channel Analog Dial with smooth hour hand, an Amber LCD Weather & Telemetry meter, and a Field Audio & Radio Deck — paired with a matching Echo-Base Slate Matte Wallpaper.",
+      "author": "UCCW Studio",
+      "category": "retro",
+      "tags": [
+        "Field Radio",
+        "Amber LCD",
+        "Rotary Dial",
+        "Tactile"
+      ],
+      "release_date": "2026-11-26",
+      "min_version_code": 326,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Comm-Link%20Terminal_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Echo-Base Slate Matte Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Echo-Base%20Slate%20Matte%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Echo-Base%20Slate%20Matte%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "grand_terminal_splitflap_2026",
+      "title": "Grand Terminal Split-Flap",
+      "subtitle": "Mechanical Departure Board, Concourse Station Analog, Perforated Boarding Pass & Lounge Audio Deck",
+      "description": "Tactile mid-century airport and railway concourse widgets crafted in anodized charcoal aluminum, brushed brass, warm amber LEDs, and aviation orange: a 4x4 Mechanical Split-Flap Departure Board, a brass-bezel Concourse Station Analog wall clock with split-flap date, a cream Perforated Boarding Pass weather ticket with tear-off stub & barcode, and a Lounge Audio & Live Album Art deck — paired with a matching Grand Terminal Slate Wallpaper.",
+      "author": "UCCW Studio",
+      "category": "retro",
+      "tags": [
+        "Split-Flap",
+        "Departure Board",
+        "Station Clock",
+        "Boarding Pass"
+      ],
+      "release_date": "2026-11-21",
+      "min_version_code": 326,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Terminal%20Departure%20Board_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Grand Terminal Slate Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Grand%20Terminal%20Slate%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Grand%20Terminal%20Slate%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "photo_montage_cover_2026",
       "title": "Cover Photo Montage",
       "subtitle": "6-Photo Cover Grid, 3-Photo Header Strip, 4-Photo Analog Watch & Album Art Montage",
@@ -674,6 +730,116 @@
     }
   ],
   "templates": [
+    {
+      "name": "Field Comm-Link Terminal",
+      "collection_id": "field_comm_unit07_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "clocks",
+        "weather",
+        "calendar"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Comm-Link%20Terminal.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Comm-Link%20Terminal_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Comm-Link%20Terminal_bg.png"
+    },
+    {
+      "name": "Rotary Channel Analog Dial",
+      "collection_id": "field_comm_unit07_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "clocks",
+        "analog"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Rotary%20Channel%20Analog%20Dial.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Rotary%20Channel%20Analog%20Dial_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Rotary%20Channel%20Analog%20Dial_bg.png"
+    },
+    {
+      "name": "Amber LCD Weather & Telemetry",
+      "collection_id": "field_comm_unit07_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "weather"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Amber%20LCD%20Weather%20%26%20Telemetry.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Amber%20LCD%20Weather%20%26%20Telemetry_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Amber%20LCD%20Weather%20%26%20Telemetry_bg.png"
+    },
+    {
+      "name": "Field Audio & Radio Deck",
+      "collection_id": "field_comm_unit07_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "music"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Audio%20%26%20Radio%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Audio%20%26%20Radio%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/field_comm_unit07_2026/Field%20Audio%20%26%20Radio%20Deck_bg.png"
+    },
+    {
+      "name": "Terminal Departure Board",
+      "collection_id": "grand_terminal_splitflap_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "clocks",
+        "weather",
+        "calendar"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Terminal%20Departure%20Board.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Terminal%20Departure%20Board_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Terminal%20Departure%20Board_bg.png"
+    },
+    {
+      "name": "Concourse Station Analog",
+      "collection_id": "grand_terminal_splitflap_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "clocks",
+        "classic"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Concourse%20Station%20Analog.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Concourse%20Station%20Analog_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Concourse%20Station%20Analog_bg.png"
+    },
+    {
+      "name": "Perforated Boarding Pass",
+      "collection_id": "grand_terminal_splitflap_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "weather"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Perforated%20Boarding%20Pass.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Perforated%20Boarding%20Pass_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Perforated%20Boarding%20Pass_bg.png"
+    },
+    {
+      "name": "Lounge Audio & Album Deck",
+      "collection_id": "grand_terminal_splitflap_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "media"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Lounge%20Audio%20%26%20Album%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Lounge%20Audio%20%26%20Album%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/grand_terminal_splitflap_2026/Lounge%20Audio%20%26%20Album%20Deck_bg.png"
+    },
     {
       "name": "Cover 6-Photo Montage",
       "collection_id": "photo_montage_cover_2026",
