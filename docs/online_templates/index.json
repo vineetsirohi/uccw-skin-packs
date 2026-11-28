@@ -2,6 +2,34 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "cyber_industrial_spec_2026",
+      "title": "Cyber Industrial & Brutalist Spec",
+      "subtitle": "Cassette-Futurism Telemetry Console, DPM System Label, Stencil Clock & Mecha Pod",
+      "description": "Industrial cassette-futurism and Swiss brutalist hardware specification bento widgets — featuring the Amber-Ochre CBRPNK ADSR telemetry console, Sage-Olive DPM SYSTM compliance chrono, Concrete-Silver split-color stencil clock, and Oxide-Crimson Mecha Unit 01 pod.",
+      "author": "UCCW Studio",
+      "category": "retro",
+      "tags": [
+        "Cyberpunk",
+        "Industrial",
+        "Brutalist",
+        "Retro"
+      ],
+      "release_date": "2026-11-28",
+      "min_version_code": 326,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Cassette%20Spec%20Telemetry%20Console_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Cyber Industrial Spec Grid Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Cyber%20Industrial%20Spec%20Grid%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Cyber%20Industrial%20Spec%20Grid%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "field_comm_unit07_2026",
       "title": "Field Radio & Amber Comm-Link",
       "subtitle": "Ruggedized Comm-Link Terminal, 1-12 Rotary Channel Analog Dial, Amber LCD Weather Meter & Radio Audio Deck",
@@ -730,6 +758,62 @@
     }
   ],
   "templates": [
+    {
+      "name": "Cassette Spec Telemetry Console",
+      "collection_id": "cyber_industrial_spec_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "nothing",
+        "system"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Cassette%20Spec%20Telemetry%20Console.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Cassette%20Spec%20Telemetry%20Console_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Cassette%20Spec%20Telemetry%20Console_bg.png"
+    },
+    {
+      "name": "DPM System Compliance Chrono",
+      "collection_id": "cyber_industrial_spec_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "nothing",
+        "sony"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/DPM%20System%20Compliance%20Chrono.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/DPM%20System%20Compliance%20Chrono_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/DPM%20System%20Compliance%20Chrono_bg.png"
+    },
+    {
+      "name": "Retro AI Stencil Split Clock",
+      "collection_id": "cyber_industrial_spec_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "sony",
+        "nothing"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Retro%20AI%20Stencil%20Split%20Clock.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Retro%20AI%20Stencil%20Split%20Clock_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Retro%20AI%20Stencil%20Split%20Clock_bg.png"
+    },
+    {
+      "name": "Mecha Unit 01 Vertical Spec Pod",
+      "collection_id": "cyber_industrial_spec_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "nothing",
+        "system"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Mecha%20Unit%2001%20Vertical%20Spec%20Pod.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Mecha%20Unit%2001%20Vertical%20Spec%20Pod_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/cyber_industrial_spec_2026/Mecha%20Unit%2001%20Vertical%20Spec%20Pod_bg.png"
+    },
     {
       "name": "Field Comm-Link Terminal",
       "collection_id": "field_comm_unit07_2026",
