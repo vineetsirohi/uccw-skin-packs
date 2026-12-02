@@ -2,6 +2,34 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "monolith_slate_capsules_2026",
+      "title": "Monolith Slate Capsules",
+      "subtitle": "Staggered 4-Tier Capsule Stack, Sculptural Slate Analog Dial, Layered Weather & Audio Deck",
+      "description": "Tactile Nordic architectural widgets crafted as thick, staggered matte-ceramic capsules in warm bone, muted slate blue, deep storm slate, and matte obsidian: a 4-tier Monolith Stacked Capsule Dashboard, a concentric Slate Analog & Date dial with smooth capsule hands, a layered Capsule Audio Deck with live album art & transport controls, and an interlocking Atmospheric Forecast — paired with a matching matte charcoal-slate wallpaper.",
+      "author": "UCCW Studio",
+      "category": "samsung",
+      "tags": [
+        "Minimal",
+        "Slate",
+        "Capsules",
+        "Tactile"
+      ],
+      "release_date": "2026-12-02",
+      "min_version_code": 326,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Stacked%20Capsule%20Dashboard_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Monolith Slate Capsules Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Slate%20Capsules%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Slate%20Capsules%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "cyber_industrial_spec_2026",
       "title": "Cyber Industrial & Brutalist Spec",
       "subtitle": "Cassette-Futurism Telemetry Console, DPM System Label, Stencil Clock & Mecha Pod",
@@ -758,6 +786,62 @@
     }
   ],
   "templates": [
+    {
+      "name": "Monolith Stacked Capsule Dashboard",
+      "collection_id": "monolith_slate_capsules_2026",
+      "category": "samsung",
+      "categories": [
+        "samsung",
+        "ios",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Stacked%20Capsule%20Dashboard.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Stacked%20Capsule%20Dashboard_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Stacked%20Capsule%20Dashboard_bg.png"
+    },
+    {
+      "name": "Monolith Slate Analog & Date",
+      "collection_id": "monolith_slate_capsules_2026",
+      "category": "samsung",
+      "categories": [
+        "samsung",
+        "classic",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Slate%20Analog%20%26%20Date.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Slate%20Analog%20%26%20Date_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Slate%20Analog%20%26%20Date_bg.png"
+    },
+    {
+      "name": "Monolith Capsule Audio Deck",
+      "collection_id": "monolith_slate_capsules_2026",
+      "category": "samsung",
+      "categories": [
+        "samsung",
+        "ios",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Capsule%20Audio%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Capsule%20Audio%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Capsule%20Audio%20Deck_bg.png"
+    },
+    {
+      "name": "Monolith Atmospheric Forecast",
+      "collection_id": "monolith_slate_capsules_2026",
+      "category": "samsung",
+      "categories": [
+        "samsung",
+        "pixel",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Atmospheric%20Forecast.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Atmospheric%20Forecast_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monolith_slate_capsules_2026/Monolith%20Atmospheric%20Forecast_bg.png"
+    },
     {
       "name": "Cassette Spec Telemetry Console",
       "collection_id": "cyber_industrial_spec_2026",
