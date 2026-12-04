@@ -1,0 +1,329 @@
+{
+  "background": {
+    "type": "BackgroundProperties",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "alpha": 255,
+    "angle": 0,
+    "background": "assets://skin_templates/retro/Neo Brutal Comic Audio Deck_bg.png",
+    "mode": 1,
+    "id": 0,
+    "name": "Background",
+    "image_scale_type": 2,
+    "fill_homescreen_widget": false,
+    "drawing_order": -1
+  },
+  "meta_data": {
+    "author": "UCCW Studio",
+    "height": 340,
+    "name": "Neo Brutal Comic Audio Deck",
+    "scale": 1,
+    "width": 680,
+    "author_email": null,
+    "creation_date": 0,
+    "sdcard_root_address": null,
+    "modify_date": 0,
+    "other_data": null,
+    "screen_height": 2400,
+    "screen_width": 1080,
+    "skin_version": "version_3",
+    "min_version_code": 326,
+    "min_version_name": "2.2.26"
+  },
+  "objects": [
+    {
+      "type": "image",
+      "id": 0,
+      "name": "Album Art",
+      "drawing_order": 1,
+      "position": {
+        "x": 48,
+        "y": 52
+      },
+      "alpha": 255,
+      "angle": 0,
+      "image_source": 1,
+      "path": null,
+      "scale": 1.0,
+      "width": 216,
+      "height": 226,
+      "scale_type": 0,
+      "corner_style": 1,
+      "corner": 14,
+      "top_left_corner": true,
+      "top_right_corner": true,
+      "bottom_left_corner": true,
+      "bottom_right_corner": true,
+      "is_tint_enabled": false,
+      "tint_color": -1
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Now Tag",
+      "drawing_order": 2,
+      "position": {
+        "x": 326,
+        "y": 66
+      },
+      "size": 16,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "NOW SPINNING",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 0,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Track Title",
+      "drawing_order": 3,
+      "position": {
+        "x": 326,
+        "y": 108
+      },
+      "size": 28,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 74,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 16,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Track Artist",
+      "drawing_order": 4,
+      "position": {
+        "x": 326,
+        "y": 144
+      },
+      "size": 19,
+      "color": -14013910,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Bold.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 75,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 20,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "battery_bar",
+      "id": 0,
+      "name": "Media Progress",
+      "drawing_order": 5,
+      "position": {
+        "x": 328,
+        "y": 208
+      },
+      "width": 290,
+      "height": 10,
+      "base_color": -661034,
+      "base_roundness": 5,
+      "progress_bar_height": 8,
+      "progress_bar_roundness": 5,
+      "alpha": 255,
+      "angle": 0,
+      "style": 0,
+      "value_provider": 12,
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "divisions": [
+        {
+          "color": -604084,
+          "div": 50
+        },
+        {
+          "color": -604084,
+          "div": 15
+        },
+        {
+          "color": -604084,
+          "div": 5
+        },
+        {
+          "color": -604084,
+          "div": 0
+        }
+      ],
+      "shadow": {
+        "color": -7829368,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Open Player Art",
+      "drawing_order": 6,
+      "position": {
+        "x": 30,
+        "y": 34
+      },
+      "width": 252,
+      "height": 262,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 9,
+      "app_name": "Open Player Art",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Open Player Info",
+      "drawing_order": 7,
+      "position": {
+        "x": 304,
+        "y": 34
+      },
+      "width": 338,
+      "height": 136,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 9,
+      "app_name": "Open Player Info",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Prev Track",
+      "drawing_order": 8,
+      "position": {
+        "x": 340,
+        "y": 228
+      },
+      "width": 72,
+      "height": 66,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 8,
+      "app_name": "Prev Track",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Play Pause",
+      "drawing_order": 9,
+      "position": {
+        "x": 420,
+        "y": 228
+      },
+      "width": 106,
+      "height": 66,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 6,
+      "app_name": "Play Pause",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Next Track",
+      "drawing_order": 10,
+      "position": {
+        "x": 538,
+        "y": 228
+      },
+      "width": 72,
+      "height": 66,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 7,
+      "app_name": "Next Track",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "background": {
+    "type": "BackgroundProperties",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "alpha": 255,
+    "angle": 0,
+    "background": "assets://skin_templates/retro/Neo Brutal Daisy Analog_bg.png",
+    "mode": 1,
+    "id": 0,
+    "name": "Background",
+    "image_scale_type": 2,
+    "fill_homescreen_widget": false,
+    "drawing_order": -1
+  },
+  "meta_data": {
+    "author": "UCCW Studio",
+    "height": 360,
+    "name": "Neo Brutal Daisy Analog",
+    "scale": 1,
+    "width": 680,
+    "author_email": null,
+    "creation_date": 0,
+    "sdcard_root_address": null,
+    "modify_date": 0,
+    "other_data": null,
+    "screen_height": 2400,
+    "screen_width": 1080,
+    "skin_version": "version_3",
+    "min_version_code": 326,
+    "min_version_name": "2.2.26"
+  },
+  "objects": [
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Dial Brand",
+      "drawing_order": 1,
+      "position": {
+        "x": 180,
+        "y": 150
+      },
+      "size": 16,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "ZINE",
+      "text_alignment": {
+        "align": 1
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 0,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Dial Day",
+      "drawing_order": 2,
+      "position": {
+        "x": 180,
+        "y": 271
+      },
+      "size": 18,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "",
+      "text_alignment": {
+        "align": 1
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 8,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "standard_analog_clock_object",
+      "id": 0,
+      "name": "Daisy Analog",
+      "drawing_order": 3,
+      "position": {
+        "x": 66,
+        "y": 64
+      },
+      "alpha": 255,
+      "angle": 0,
+      "scale": 0.76,
+      "step_mode": 0,
+      "hour_mode": 0,
+      "timezone_id": "",
+      "hour_image": "assets://defaultAnalogClockHands/baton_hour.png",
+      "minute_image": "assets://defaultAnalogClockHands/baton_minute.png",
+      "hour_color": -15461356,
+      "minute_color": -15461356
+    },
+    {
+      "type": "rectangle",
+      "id": 0,
+      "name": "Center Cap",
+      "drawing_order": 4,
+      "position": {
+        "x": 171,
+        "y": 169
+      },
+      "alpha": 255,
+      "angle": 0,
+      "roundness": 9,
+      "width": 18,
+      "height": 18,
+      "stroke": 2,
+      "color": -883664,
+      "is_hollow": false,
+      "shadow": {
+        "color": -7829368,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Date Tag",
+      "drawing_order": 5,
+      "position": {
+        "x": 374,
+        "y": 62
+      },
+      "size": 16,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "STAY POSITIVE",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 0,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Mini Date",
+      "drawing_order": 6,
+      "position": {
+        "x": 374,
+        "y": 98
+      },
+      "size": 23,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "{\"day_format\": 8, \"day_of_the_week_format\": 7, \"layout_format\": \"wdm\", \"month_format\": 4, \"separator\": \" \\u00b7 \", \"separator2\": \" \", \"separator3\": \" \", \"year_format\": 1}",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 2
+      },
+      "text_provider": {
+        "id": 20,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Mini Temp",
+      "drawing_order": 7,
+      "position": {
+        "x": 374,
+        "y": 198
+      },
+      "size": 48,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Anton-Regular.ttf"
+      },
+      "prefix": "",
+      "suffix": "\u00b0",
+      "text": "",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 24,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Mini Cond",
+      "drawing_order": 8,
+      "position": {
+        "x": 456,
+        "y": 176
+      },
+      "size": 19,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 2
+      },
+      "text_provider": {
+        "id": 25,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 12,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Mini City",
+      "drawing_order": 9,
+      "position": {
+        "x": 456,
+        "y": 204
+      },
+      "size": 16,
+      "color": -14013910,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Bold.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 2
+      },
+      "text_provider": {
+        "id": 52,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 13,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Mini Bat Tag",
+      "drawing_order": 10,
+      "position": {
+        "x": 374,
+        "y": 274
+      },
+      "size": 17,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "",
+      "text": "BATTERY",
+      "text_alignment": {
+        "align": 0
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 0,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "text_object",
+      "id": 0,
+      "name": "Mini Bat Val",
+      "drawing_order": 11,
+      "position": {
+        "x": 614,
+        "y": 276
+      },
+      "size": 23,
+      "color": -15461356,
+      "alpha": 255,
+      "angle": 0,
+      "bold": false,
+      "italic": false,
+      "font": {
+        "type": 1,
+        "font": "fonts/Roboto-Black.ttf"
+      },
+      "prefix": "",
+      "suffix": "%",
+      "text": "",
+      "text_alignment": {
+        "align": 2
+      },
+      "text_case": {
+        "text_case": 0
+      },
+      "text_provider": {
+        "id": 22,
+        "file": ""
+      },
+      "event_index": 0,
+      "max_length": 0,
+      "shadow": {
+        "color": -16777216,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "battery_bar",
+      "id": 0,
+      "name": "Mini Bat Bar",
+      "drawing_order": 12,
+      "position": {
+        "x": 378,
+        "y": 292
+      },
+      "width": 234,
+      "height": 12,
+      "base_color": -661034,
+      "base_roundness": 6,
+      "progress_bar_height": 10,
+      "progress_bar_roundness": 6,
+      "alpha": 255,
+      "angle": 0,
+      "style": 0,
+      "value_provider": 0,
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "divisions": [
+        {
+          "color": -604084,
+          "div": 50
+        },
+        {
+          "color": -604084,
+          "div": 15
+        },
+        {
+          "color": -604084,
+          "div": 5
+        },
+        {
+          "color": -604084,
+          "div": 0
+        }
+      ],
+      "shadow": {
+        "color": -7829368,
+        "dx": 0,
+        "dy": 0,
+        "radius": 0
+      }
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Tap Dial",
+      "drawing_order": 13,
+      "position": {
+        "x": 36,
+        "y": 34
+      },
+      "width": 288,
+      "height": 288,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 0,
+      "app_name": "Tap Dial",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Tap Date",
+      "drawing_order": 14,
+      "position": {
+        "x": 352,
+        "y": 34
+      },
+      "width": 286,
+      "height": 86,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 10,
+      "app_name": "Tap Date",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Tap Weather",
+      "drawing_order": 15,
+      "position": {
+        "x": 352,
+        "y": 136
+      },
+      "width": 286,
+      "height": 86,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 1,
+      "app_name": "Tap Weather",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    },
+    {
+      "type": "hotspot",
+      "id": 0,
+      "name": "Tap Battery",
+      "drawing_order": 16,
+      "position": {
+        "x": 352,
+        "y": 238
+      },
+      "width": 286,
+      "height": 84,
+      "shape": 0,
+      "hotspot_mode": 1,
+      "uccw_type": 5,
+      "app_name": "Tap Battery",
+      "intent": null,
+      "alpha": 255,
+      "angle": 0
+    }
+  ]
+}

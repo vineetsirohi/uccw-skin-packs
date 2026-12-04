@@ -2,6 +2,34 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "neo_brutal_pop_zine_2026",
+      "title": "Neo Brutal Pop Zine",
+      "subtitle": "Chunky Zine Clock Bento, Smiley Daisy Analog Dial, Sticker Audio Deck & Comic Forecast",
+      "description": "Bold, playful, unapologetic retro-comic Neo-Brutalist widgets crafted on warm newsprint cream with thick ink-black borders, hard offset drop shadows, and vibrant bubblegum pink, tangerine, teal mint, sunburst yellow, and periwinkle panels: a 4x4 Neo Brutal Zine Dashboard with daisy-smiley stamp, a Daisy Analog watch dial with smooth baton hands, a Comic Audio Deck with live album art, and a color-blocked Weather Zine — paired with a clean vintage dot-grid wallpaper.",
+      "author": "UCCW Studio",
+      "category": "retro",
+      "tags": [
+        "Neo-Brutalism",
+        "Comic",
+        "Playful",
+        "Retro"
+      ],
+      "release_date": "2026-12-04",
+      "min_version_code": 326,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Zine%20Dashboard_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Neo Brutal Cream Dot-Grid Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Cream%20Dot-Grid%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Cream%20Dot-Grid%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "monolith_slate_capsules_2026",
       "title": "Monolith Slate Capsules",
       "subtitle": "Staggered 4-Tier Capsule Stack, Sculptural Slate Analog Dial, Layered Weather & Audio Deck",
@@ -786,6 +814,59 @@
     }
   ],
   "templates": [
+    {
+      "name": "Neo Brutal Zine Dashboard",
+      "collection_id": "neo_brutal_pop_zine_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "modern",
+        "pixel"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Zine%20Dashboard.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Zine%20Dashboard_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Zine%20Dashboard_bg.png"
+    },
+    {
+      "name": "Neo Brutal Daisy Analog",
+      "collection_id": "neo_brutal_pop_zine_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "classic"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Daisy%20Analog.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Daisy%20Analog_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Daisy%20Analog_bg.png"
+    },
+    {
+      "name": "Neo Brutal Comic Audio Deck",
+      "collection_id": "neo_brutal_pop_zine_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Comic%20Audio%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Comic%20Audio%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Comic%20Audio%20Deck_bg.png"
+    },
+    {
+      "name": "Neo Brutal Weather Zine",
+      "collection_id": "neo_brutal_pop_zine_2026",
+      "category": "retro",
+      "categories": [
+        "retro",
+        "pixel"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Weather%20Zine.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Weather%20Zine_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/neo_brutal_pop_zine_2026/Neo%20Brutal%20Weather%20Zine_bg.png"
+    },
     {
       "name": "Monolith Stacked Capsule Dashboard",
       "collection_id": "monolith_slate_capsules_2026",
