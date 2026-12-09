@@ -2,6 +2,34 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "monochrome_wave_strata_2026",
+      "title": "Monochrome Wave Strata",
+      "subtitle": "Sculptural Wave Analog Clock, Layered Ceramic Hero Dashboard, Audio Deck & Weather Horizon",
+      "description": "Architectural Scandinavian widgets crafted in 7 tiers of matte alabaster, limestone, graphite, and obsidian 3D paper-cut waves with soft directional shadows: a vertical Strata Wave Analog Clock with 12 raised baton indices and smooth baton hands, a 4x4 Strata Wave Hero Dashboard, a layered Audio Deck with live album art & transport controls, and a Wave Weather Horizon — paired with a matching gallery-gray strata wallpaper.",
+      "author": "UCCW Studio",
+      "category": "classic",
+      "tags": [
+        "Minimal",
+        "Monochrome",
+        "Analog",
+        "Sculptural"
+      ],
+      "release_date": "2026-12-09",
+      "min_version_code": 326,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Analog%20Clock_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Monochrome Wave Strata Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Monochrome%20Wave%20Strata%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Monochrome%20Wave%20Strata%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "neo_brutal_pop_zine_2026",
       "title": "Neo Brutal Pop Zine",
       "subtitle": "Chunky Zine Clock Bento, Smiley Daisy Analog Dial, Sticker Audio Deck & Comic Forecast",
@@ -814,6 +842,62 @@
     }
   ],
   "templates": [
+    {
+      "name": "Strata Wave Analog Clock",
+      "collection_id": "monochrome_wave_strata_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "ios",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Analog%20Clock.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Analog%20Clock_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Analog%20Clock_bg.png"
+    },
+    {
+      "name": "Strata Wave Hero Dashboard",
+      "collection_id": "monochrome_wave_strata_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "samsung",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Hero%20Dashboard.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Hero%20Dashboard_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Hero%20Dashboard_bg.png"
+    },
+    {
+      "name": "Strata Wave Audio Deck",
+      "collection_id": "monochrome_wave_strata_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "ios",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Audio%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Audio%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Audio%20Deck_bg.png"
+    },
+    {
+      "name": "Strata Wave Weather Horizon",
+      "collection_id": "monochrome_wave_strata_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "pixel",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Weather%20Horizon.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Weather%20Horizon_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/monochrome_wave_strata_2026/Strata%20Wave%20Weather%20Horizon_bg.png"
+    },
     {
       "name": "Neo Brutal Zine Dashboard",
       "collection_id": "neo_brutal_pop_zine_2026",
