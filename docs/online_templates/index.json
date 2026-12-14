@@ -2,6 +2,34 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "christmas_2026",
+      "title": "Christmas and New Year",
+      "subtitle": "Christmas & New Year Countdown, Christmas Wreath Analog Clock, Winter Weather & Holiday Audio Deck",
+      "description": "Festive holiday keepsake widgets crafted in deep evergreen pine, cranberry lacquer, burnished champagne gold, and warm snow alabaster: a dual live Christmas & New Year Countdown widget, a Christmas Wreath Analog Clock with smooth sword hands, a snow-dusted Winter Hearth Weather & Agenda card, and a Holiday Carols Audio Deck with live album art & transport controls — paired with a matching evergreen & gold wallpaper.",
+      "author": "UCCW Studio",
+      "category": "classic",
+      "tags": [
+        "Christmas",
+        "Countdown",
+        "New Year",
+        "Holiday"
+      ],
+      "release_date": "2026-12-14",
+      "min_version_code": 335,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20%26%20New%20Year%20Countdown_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Christmas Evergreen & Gold Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20Evergreen%20%26%20Gold%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20Evergreen%20%26%20Gold%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "monochrome_wave_strata_2026",
       "title": "Monochrome Wave Strata",
       "subtitle": "Sculptural Wave Analog Clock, Layered Ceramic Hero Dashboard, Audio Deck & Weather Horizon",
@@ -842,6 +870,61 @@
     }
   ],
   "templates": [
+    {
+      "name": "Christmas & New Year Countdown",
+      "collection_id": "christmas_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "ios",
+        "modern"
+      ],
+      "min_version_code": 335,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20%26%20New%20Year%20Countdown.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20%26%20New%20Year%20Countdown_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20%26%20New%20Year%20Countdown_bg.png"
+    },
+    {
+      "name": "Christmas Wreath Analog Clock",
+      "collection_id": "christmas_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "retro"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20Wreath%20Analog%20Clock.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20Wreath%20Analog%20Clock_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Christmas%20Wreath%20Analog%20Clock_bg.png"
+    },
+    {
+      "name": "Winter Hearth Weather & Agenda",
+      "collection_id": "christmas_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "pixel",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Winter%20Hearth%20Weather%20%26%20Agenda.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Winter%20Hearth%20Weather%20%26%20Agenda_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Winter%20Hearth%20Weather%20%26%20Agenda_bg.png"
+    },
+    {
+      "name": "Holiday Carols Audio Deck",
+      "collection_id": "christmas_2026",
+      "category": "classic",
+      "categories": [
+        "classic",
+        "ios",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Holiday%20Carols%20Audio%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Holiday%20Carols%20Audio%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/christmas_2026/Holiday%20Carols%20Audio%20Deck_bg.png"
+    },
     {
       "name": "Strata Wave Analog Clock",
       "collection_id": "monochrome_wave_strata_2026",
