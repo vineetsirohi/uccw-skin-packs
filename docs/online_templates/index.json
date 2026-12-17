@@ -2,6 +2,34 @@
   "manifest_version": 2,
   "collections": [
     {
+      "id": "modern_light_christmas_2026",
+      "title": "Nordic Frost Christmas",
+      "subtitle": "Modern Light Christmas Countdown, Snowflake Ceramic Analog, Winter Weather & Calendar & Acoustic Deck",
+      "description": "Modern Scandinavian light-themed holiday widgets crafted in warm snow porcelain, frosted ice mist, eucalyptus-pine tint, deep Nordic pine ink, champagne brass, and holly crimson: a dual live Christmas & New Year Countdown card, a Snowflake Ceramic Analog Clock with smooth baton hands, a split Winter Frost Weather & Monthly Calendar widget, and a Winter Acoustic Audio Deck with live album art & transport controls — paired with a matching sunlit frost & pine wallpaper.",
+      "author": "UCCW Studio",
+      "category": "ios",
+      "tags": [
+        "Christmas",
+        "Light Theme",
+        "Nordic",
+        "Countdown"
+      ],
+      "release_date": "2026-12-17",
+      "min_version_code": 335,
+      "featured": true,
+      "notify": true,
+      "access_type": "free",
+      "product_id": null,
+      "hero_thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Nordic%20Frost%20Christmas%20Countdown_thumb.png",
+      "wallpapers": [
+        {
+          "name": "Nordic Frost & Pine Minimal Wallpaper",
+          "url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Nordic%20Frost%20%26%20Pine%20Minimal%20Wallpaper.jpg",
+          "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Nordic%20Frost%20%26%20Pine%20Minimal%20Wallpaper_thumb.jpg"
+        }
+      ]
+    },
+    {
       "id": "christmas_2026",
       "title": "Christmas and New Year",
       "subtitle": "Christmas & New Year Countdown, Christmas Wreath Analog Clock, Winter Weather & Holiday Audio Deck",
@@ -870,6 +898,62 @@
     }
   ],
   "templates": [
+    {
+      "name": "Nordic Frost Christmas Countdown",
+      "collection_id": "modern_light_christmas_2026",
+      "category": "ios",
+      "categories": [
+        "ios",
+        "modern",
+        "classic"
+      ],
+      "min_version_code": 335,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Nordic%20Frost%20Christmas%20Countdown.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Nordic%20Frost%20Christmas%20Countdown_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Nordic%20Frost%20Christmas%20Countdown_bg.png"
+    },
+    {
+      "name": "Snowflake Ceramic Analog Clock",
+      "collection_id": "modern_light_christmas_2026",
+      "category": "ios",
+      "categories": [
+        "ios",
+        "classic",
+        "modern"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Snowflake%20Ceramic%20Analog%20Clock.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Snowflake%20Ceramic%20Analog%20Clock_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Snowflake%20Ceramic%20Analog%20Clock_bg.png"
+    },
+    {
+      "name": "Winter Frost Weather & Calendar",
+      "collection_id": "modern_light_christmas_2026",
+      "category": "ios",
+      "categories": [
+        "ios",
+        "modern",
+        "pixel"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Winter%20Frost%20Weather%20%26%20Calendar.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Winter%20Frost%20Weather%20%26%20Calendar_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Winter%20Frost%20Weather%20%26%20Calendar_bg.png"
+    },
+    {
+      "name": "Winter Acoustic Audio Deck",
+      "collection_id": "modern_light_christmas_2026",
+      "category": "ios",
+      "categories": [
+        "ios",
+        "modern",
+        "classic"
+      ],
+      "min_version_code": 326,
+      "uccw_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Winter%20Acoustic%20Audio%20Deck.uccw",
+      "thumb_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Winter%20Acoustic%20Audio%20Deck_thumb.png",
+      "bg_url": "https://raw.githubusercontent.com/vineetsirohi/uccw-skin-packs/main/docs/online_templates/packs/modern_light_christmas_2026/Winter%20Acoustic%20Audio%20Deck_bg.png"
+    },
     {
       "name": "Christmas & New Year Countdown",
       "collection_id": "christmas_2026",
